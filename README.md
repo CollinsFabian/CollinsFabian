@@ -21,7 +21,7 @@ I'm a passionate software developer with a keen interest in building impactful p
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CollinsFabian&layout=compact&theme=radical&hide=css,html&cache_seconds=86400)
 -->
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=CollinsFabian&theme=dark&backgrgound=00000000&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=CollinsFabian&theme=dark&background=00000000&date_format=M%20j%5B%2C%20Y%5D&hide_border=true)](https://git.io/streak-stats)
 
 <div align="center">
   <a href="https://commit-history.com/CollinsFabian">
