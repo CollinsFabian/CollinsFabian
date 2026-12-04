@@ -17,9 +17,11 @@ I'm a passionate software developer with a keen interest in building impactful p
 ## GitHub Stats
 ![CollinsFabian's GitHub Stats](https://github-readme-stats-zi-urch.vercel.app/api?username=CollinsFabian&show_icons=true&theme=radical&cache_seconds=2400&v=0)
 
+<!--
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=CollinsFabian&layout=compact&theme=radical&hide=css,html&cache_seconds=86400)
+-->
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=CollinsFabian)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=CollinsFabian&theme=dark)](https://git.io/streak-stats)
 
 <div align="center">
   <a href="https://commit-history.com/CollinsFabian">
